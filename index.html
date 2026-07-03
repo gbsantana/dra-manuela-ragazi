@@ -251,15 +251,19 @@
 
     /* DEPOIMENTO */
     #depoimento{ background:var(--eucalyptus); color:var(--porcelain); }
-    .quote-wrap{ max-width:760px; margin-inline:auto; text-align:center; }
-    .stars{ display:flex; gap:.35rem; justify-content:center; color:var(--champagne-2); margin-bottom:1.6rem; }
-    .stars svg{ width:24px; height:24px; }
-    .quote{ font-family:var(--serif); font-size:clamp(1.4rem,1.1rem + 1.6vw,2.1rem); line-height:1.35; font-weight:300; }
-    .quote em{ color:var(--champagne-2); font-style:italic; }
-    .quote-by{ margin-top:1.8rem; font-size:.92rem; color:rgba(246,244,239,.7); }
-    .quote-by b{ color:var(--porcelain); font-weight:600; }
-    .quote-by .src{ display:inline-flex; align-items:center; gap:.4rem; }
-    .quote-by .src svg{ width:15px; height:15px; vertical-align:middle; }
+    #depoimento .sec-head{ margin-inline:auto; text-align:center; }
+    #depoimento .sec-head p{ color:rgba(246,244,239,.75); }
+    #depoimento .eyebrow{ color:var(--champagne-2); }
+    .stars{ display:flex; gap:.35rem; justify-content:center; color:var(--champagne-2); }
+    .stars svg{ width:18px; height:18px; }
+    .reviews-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,400px)); justify-content:center; gap:1.1rem; }
+    .review-card{ background:rgba(246,244,239,.07); border:1px solid rgba(246,244,239,.16); border-radius:var(--r); padding:1.5rem 1.6rem; display:flex; flex-direction:column; gap:.95rem; }
+    .review-card .stars{ justify-content:flex-start; }
+    .review-text{ font-family:var(--serif); font-size:1.08rem; line-height:1.5; font-weight:300; }
+    .review-text em{ color:var(--champagne-2); font-style:italic; }
+    .review-by{ margin-top:auto; font-size:.86rem; color:rgba(246,244,239,.72); }
+    .review-by b{ display:block; color:var(--porcelain); font-weight:600; font-size:.95rem; }
+    .review-by a{ color:rgba(246,244,239,.72); text-decoration:underline; text-underline-offset:3px; }
 
     /* LOCAL */
     .local-grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,3.5rem); align-items:stretch; }
@@ -506,17 +510,26 @@
 
   <!-- DEPOIMENTO -->
   <section id="depoimento">
-    <div class="wrap quote-wrap reveal">
-      <div class="stars" aria-label="Avaliação 5 de 5 estrelas">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Avaliações</span>
+        <h2>O que dizem os pacientes</h2>
+        <p>Avaliações reais publicadas no Google.</p>
       </div>
-      <p class="quote">“Excelente trabalho! Extremamente detalhista e atenciosa. O procedimento foi muito tranquilo, indolor e o resultado final <em>superou minhas expectativas</em>. Trabalho de artista!”</p>
-      <p class="quote-by"><b>Mariana Mira</b> · <span class="src"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>Avaliação no Google</span></p>
-      <div class="reviews-cta">
+      <div class="reviews-grid reveal">
+        <article class="review-card">
+          <div class="stars" aria-label="Avaliação 5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
+          </div>
+          <p class="review-text">“Excelente trabalho! Extremamente detalhista e atenciosa. O procedimento foi muito tranquilo, indolor e o resultado final <em>superou minhas expectativas</em>. Trabalho de artista!”</p>
+          <div class="review-by"><b>Mariana Mira</b><span>Avaliação no Google</span></div>
+        </article>
+      </div>
+      <div class="reviews-cta reveal">
         <a class="btn-rev btn-rev-solid" href="https://www.google.com/search?q=Dra.+Manuela+Ragazi+dentista+Botafogo" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 6 21.6l1.4-6.7L2.3 9l6.9-.7z"/></svg>
           Ver avaliações no Google
