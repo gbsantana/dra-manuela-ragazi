@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/avaliar",
+      "destination": "https://www.google.com/search?q=Dra.+Manuela+Ragazi+dentista+Botafogo",
+      "permanent": false
+    }
+  ]
+}
